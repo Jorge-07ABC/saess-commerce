@@ -243,3 +243,11 @@ input:active {
 .btn-submit:hover {
     background-color: #1d4ed8;
 }
+
+.mensaje-error {
+    color: #d93025;
+    font-size: 0.9rem;
+    text-align: center;
+    min-height: 1.2em;
+    margin: 8px 0;
+}

@@ -69,6 +69,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (res.ok) {
                 alert('Registro exitoso');
                 form.reset();
+                window.location.href = '../../Iniciar%20sesion/index.html';
             } else {
                 alert(data.mensaje || data.error || 'No se pudo completar el registro');
             }

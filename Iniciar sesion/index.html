@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <!-- Librería de iconos Font Awesome -->
-    <link rel="stylesheet" href="all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
@@ -35,13 +35,13 @@
         
         <h3>Iniciar sesión</h3>
 
-        <form class="login-form">
+        <form class="login-form" id="form-login">
             <!-- Campo Usuario -->
             <div class="input-group">
-                <label for="usuario">Usuario</label>
+                <label for="usuario">Correo</label>
                 <div class="input-wrapper">
                     <i class="fa-regular fa-envelope input-icon"></i>
-                    <input type="text" id="usuario" placeholder="Ingrese su usuario" required>
+                    <input type="email" id="usuario" placeholder="Ingrese su Correo" required>
                 </div>
             </div>
 
@@ -65,17 +65,21 @@
                 <a href="#" class="forgot-password">¿Olvidó su contraseña?</a>
             </div>
             <div class="form-footer">
-                <p>¿No tienes una cuenta? <a href="registro.html" class="create-account-link">Crear cuenta</a></p>
+                <p>¿No tienes una cuenta? <a href="../Crear%20cuenta/index.html" class="create-account-link">Crear cuenta</a></p>
             </div>
 
             <!-- Botón de Envío -->
+            <p id="mensaje" class="mensaje-error"></p>
             <button type="submit" class="btn-submit">Iniciar sesión</button>
         </form>
     </main>
 
     <!-- Enlace al archivo de JavaScript (Colócalo antes de cerrar el body) -->
     <script src="script.js"></script>
-    </main>
+    <script src="login.js"></script>
+    <script>console.log('PRUEBA HTML');</script>
+
+    
 
 </body>
 </html>

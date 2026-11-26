@@ -226,6 +226,7 @@ input:active {
   background-color: #007bff;
   color: white;
   font-weight: bold;
+  margin-bottom: 8px;
   
   /* 1. Sombra inicial que da el efecto 3D */
   box-shadow: 5px 5px 0 #0056b3;
