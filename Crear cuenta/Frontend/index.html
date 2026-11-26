@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAES Commerce - Crear cuenta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Librería de iconos Font Awesome -->
+    <link rel="stylesheet" href="all.min.css">
+</head>
+<body>
+     <header class="header">
+        <div class="logo-container">
+            <div class="logo-box">
+                <i class="fa-solid fa-box-open"></i>
+            </div>
+            <div class="logo-text">
+                <h1>SAES</h1>
+                <h2>COMMERCE</h2>
+            </div>
+        </div>
+        <h1 class="subtitle">Bienvenido</h1>
+    </header>
+
+    <main class="signup-container">
+        <div class="avatar-icon">
+            <i class="fa-solid fa-user-tie"></i>
+        </div>
+               
+        <h3>Crear cuenta</h3>
+
+         <div class="contenedor-formulario">
+          <h2>Por favor ingrese su información personal</h2>
+         
+
+        <form class="signup-form" id="form-registro">
+            <P> Atencion los campos en asterisco(*)son obligatorios</P>
+
+             <!-- Campo Usuario -->
+            <div class="input-group">
+                <label><span style="color: red; font-weight: bold;">*</span> Nombres</label>
+                <div class="input-wrapper">
+                    <input type="text" id="nombres" placeholder="Ingrese nombres" required>
+                
+                </div>
+             </div>
+             
+
+            <!-- Apellidos -->
+            <div class="input-group">
+                <label><span style="color: red; font-weight: bold;">*</span> Apellidos</label>
+                <div class="input-wrapper">
+                    <input type="text" id="apellidos" placeholder="Ingrese Apellidos" required>
+                </div>
+            </div>  
+            
+            <!-- Cedula -->
+            <div class="input-group">
+                <label><span style="color: red; font-weight: bold;">*</span> Cedula</label>
+                <div class="input-wrapper">
+                    <input type="text" id="cedula" placeholder="Ingrese cedula" required>
+                </div>
+            </div>    
+
+            <!-- Fecha de nacimiento -->
+            <div class="input-group">
+                <label><span style="color: red; font-weight: bold;">*</span> Fecha de nacimiento</label>
+                <div class="input-wrapper">
+                    <input type="date" id="fecha_nacimiento" 
+                    min="1900-01-01" max="2008-12-31" required>
+                </div>
+            </div>   
+
+            <!-- Campo de Correo Electrónico -->
+           <div class="input-group">
+               <label><span style="color: red; font-weight: bold;">*</span> Correo Electronico </label>
+               <div class="input-wrapper">
+                   <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+               </div>
+           </div>
+
+           <!--Contraseña-->
+           <div class="input-group">
+            <label><span style="color: red; font-weight: bold;">*</span>Contraseña</label>
+            <div class="input-wrapper">
+             <input
+               type="password"
+               id="contrasena"
+               name="password"
+               placeholder="Mínimo 8 caracteres"
+               minlength="8"
+               autocomplete="new-password"
+               required
+             >
+             <i class="fa-regular fa-eye toggle-password" id="btn-toggle-password" style="cursor: pointer;"></i>
+            </div>
+           </div>
+
+           <div class="input-group">
+            <label><span style="color: red; font-weight: bold;">*</span> Confirmar Contraseña</label>
+            <div class="input-wrapper">
+             <input
+               type="password"
+               id="confirmar_password"
+               name="confirmar_password"
+               placeholder="Repite tu contraseña"
+               minlength="8"
+               autocomplete="new-password"
+               required
+             >
+             <i class="fa-regular fa-eye toggle-password" id="btn-toggle-confirmar" style="cursor: pointer;"></i>
+
+            </div>
+           </div>
+
+            <!-- Telefono -->
+            <div class="input-group">
+                <label><span style="color: red; font-weight: bold;">*</span> Telefono</label>
+                <div class="input-wrapper">
+                    <input type="tel" id="telefono" placeholder="Ingrese numero de telefono" required>
+                </div>
+            </div>    
+
+
+         <label>
+          <input type="checkbox" id="terminos" name="terminos" class="checkbox-oculto" required>
+           He leído y acepto los
+           <a href="terminos.html" target="_blank">Términos y Condiciones</a> y la
+           <a href="politica-datos.html" target="_blank">Política de Tratamiento de Datos</a>.
+      
+          <span class="boton-terminos">
+         <span class="chulito">✓</span> 
+         Aceptar Términos y Condiciones
+         </span>
+         </label>
+
+         <br><br>
+             <button type="submit" class="btn-continue">Continuar</button>
+        </form>
+      </div>
+    </main>
+
+   <!-- Conexión con el archivo JavaScript del Frontend -->
+   <script src="registro.js"></script>
+   
+
+</body>
+</html>
